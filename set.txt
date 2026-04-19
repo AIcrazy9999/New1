@@ -1,0 +1,122 @@
+1. Write a Python program to create a set.
+a = {1, 2, 3, 'foo', 'bar'}
+print(type(a))
+b=[0, 1, 2, 3, 4]
+print(type(b))
+output:
+<class 'set'>
+<class 'list'>
+*************************************************************************************************
+2. Write a Python program to iterate over sets.
+num_set = set([0, 1, 2, 3, 4, 5])
+for i in num_set:
+    print(i, end=' ')
+output: 0 1 2 3 4 5 
+*************************************************************************************************
+3. Write a Python program to create an intersection of sets.
+a={1,2,3,4,5}
+b={3,4,5,6,7,8}
+c=a & b
+print(c)
+output: {3, 4, 5}
+*************************************************************************************************
+4. Write a Python program to create a union of sets.
+a={1,2,3,4,5}
+b={3,4,5,6,7,8}
+c=a.union(b)
+print(c)
+ouput:
+{1, 2, 3, 4, 5, 6, 7, 8}
+*************************************************************************************************
+5. Write a Python program to create set difference.
+setn1={1, 1, 2, 3, 4, 5}
+setn2={1, 5, 6, 7, 8, 9}
+r1=setn1-setn2
+print(r1)
+r2=setn2-setn1
+print(r2)
+ouput:
+{2, 3, 4}
+{8, 9, 6, 7}
+*************************************************************************************************
+7. Write a Python program to check if a set is a subset of another set.
+setx = {"apple", "mango"}
+sety = {"mango", "orange"}
+setz = {"mango"}
+
+print(type(setx))
+r1=setx<=sety
+print(r1)
+
+r2=setz<=sety
+print(r2)
+
+r3=setz.issubset(sety)
+print(r3)
+
+output:
+<class 'set'>
+False
+True
+True
+*************************************************************************************************
+8. Write a Python program to remove all elements from a given set.
+setn={'red','yellow','blue'}
+setn.clear()
+print(setn)
+output:
+set()
+*************************************************************************************************
+9. Write a Python program to find the maximum and minimum values in a set
+a={2,3,4,5,6}
+b={3,7,9,10}
+c=max(a)
+print(c)
+d=min(b)
+print(d)
+output:
+6
+3
+*************************************************************************************************
+10. Write a Python program to check if a given set is a superset of itself and a superset of another given set.
+num1 = {1, 2, 3, 4, 5, 7}
+num2 = {2, 4}
+num3 = {2, 4}
+c=num1.issuperset(num1)
+
+print("value of num1",c)
+print(num1 > num2)
+print(num3 >num2)
+print(num2 > num3)
+output:
+value of num1 True
+True
+False
+False
+*************************************************************************************************
+11. Given two sets of numbers, write a Python program to find the missing numbers in the second set as compared to the first and vice versa. Use the Python set.
+
+def m(setn1,setn2):
+    return set(setn1)-set(setn2),set(setn2)-(setn1)
+setn1 = {1, 2, 3, 4, 5, 6}
+setn2 = {3, 4, 5, 6, 7, 8}
+re=m(setn1,setn2)
+print(re[0])
+print(re[1])
+output:
+{1, 2}
+{8, 7}
+*************************************************************************************************
+12. Write a Python program to remove all duplicates from a given list of strings and return a list of unique strings. Use the Python set data type.
+def remove_duplicates(strings):
+    # Convert the 'strings' list into a set to remove duplicate elements.
+    return list(set(strings))
+
+# Define a list of strings 'strs' for testing.
+strs = ['foo', 'bar', 'abc', 'foo', 'qux', 'bar', 'baz']
+print("Original list of strings:")
+print(strs)
+# Call the 'remove_duplicates' function and print the list of unique strings.
+print("List of strings after removing duplicates:")
+print(remove_duplicates(strs))
+*************************************************************************************************
